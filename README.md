@@ -36,11 +36,11 @@ And before you run anything, every template tells you how ready it is (its
 ## The same automation, with fewer moving parts
 
 Here are the <!-- n:hand -->6<!-- /n --> hand-built templates and a Slack chatbot,
-with animated previews of four workflows:
+with animated previews of five workflows:
 
 | Automation | n8n original | Yantra template | Preview |
 |---|---|---|---|
-| [Talk to your SQLite database with an AI agent](database-and-storage/talk-to-your-sqlite-database-with-a-langchain-ai-agent.json) | 10 nodes: manual trigger, HTTP download, unzip, write file, chat trigger, read file, Set, LangChain SQL agent, OpenAI model, memory | 2 steps: Start -> agent (sandbox) -> End | — |
+| [Talk to your SQLite database with an AI agent](database-and-storage/talk-to-your-sqlite-database-with-a-langchain-ai-agent.json) | 10 nodes: manual trigger, HTTP download, unzip, write file, chat trigger, read file, Set, LangChain SQL agent, OpenAI model, memory | 2 steps: Start -> agent (sandbox) -> End | <img src="database-and-storage/talk-to-your-sqlite-database-with-a-langchain-ai-agent.gif" alt="SQLite workflow demo showing the Chinook database setup, SQL agent run, and result" width="360" /> |
 | [Reconcile rent payments against a tenants spreadsheet](ai-research-and-data/reconcile-rent-payments-with-local-excel-spreadsheet-and-openai.json) | 11 nodes and a self-hosted instance: file trigger, file read, CSV extract, Set, agent, OpenAI model, output parser, two code tools reading the xlsx, Split Out, Code appending to the xlsx | 2 steps: Start -> agent (sandbox reads the sheets and writes alerts.xlsx) -> End | — |
 | [Telegram chat with PDF](telegram/telegram-chat-with-pdf.json) | 18 nodes and a Pinecone index: If, Telegram file download, MIME fix, data loader, text splitter, two embeddings, two vector stores, retriever, QA chain, Groq model, Limit, two replies, two error ends | 4 steps: Start -> agent (sandbox reads the PDF) -> reply params -> Telegram send -> End | — |
 | [Force AI to use a specific output format](openai-and-llms/ai-langchain-output-parser-4.json) | 7 nodes, with separate model and output-parser helpers | 3 steps: Start -> LLM Chain (inline JSON schema, connected Chat Model) -> End | <img src="openai-and-llms/ai-langchain-output-parser-4.gif" alt="Structured-output workflow demo" width="360" /> |
